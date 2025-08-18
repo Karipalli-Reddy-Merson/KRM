@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps & Automation Solutions</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .hero {
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        .service-card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            height: 100%;
+            background-color: white;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        .tech-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #2c5364;
+        }
+        .tech-badge {
+            margin-right: 5px;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            background-color: rgba(44, 83, 100, 0.1);
+            color: #2c5364;
+        }
+        .pipeline-step {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 30px;
+        }
+        .pipeline-step:before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2px;
+            height: 100%;
+            background: #2c5364;
+        }
+        .pipeline-step:last-child:before {
+            height: 50%;
+        }
+        .step-number {
+            position: absolute;
+            left: -15px;
+            top: 0;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #2c5364;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    
+    <section class="hero">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-4">DevOps & Automation</h1>
+            <p class="lead fs-4">Streamline your development lifecycle with continuous integration and delivery</p>
+        </div>
+    </section>
+
+    
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+             
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card">
+                        <div class="card-body p-4 text-center">
+                            <i class="fas fa-sync-alt tech-icon"></i>
+                            <h3 class="mb-3">CI/CD Pipelines</h3>
+                            <p class="mb-4">Automated build, test, and deployment workflows for rapid, reliable releases.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-primary tech-badge">Jenkins</span>
+                                <span class="badge bg-primary tech-badge">GitHub Actions</span>
+                                <span class="badge bg-primary tech-badge">GitLab CI/CD</span>
+                                <span class="badge bg-primary tech-badge">CircleCI</span>
+                                <span class="badge bg-primary tech-badge">ArgoCD</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card">
+                        <div class="card-body p-4 text-center">
+                            <i class="fas fa-code tech-icon"></i>
+                            <h3 class="mb-3">Infrastructure as Code</h3>
+                            <p class="mb-4">Manage and provision infrastructure through code for consistency and version control.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-success tech-badge">Terraform</span>
+                                <span class="badge bg-success tech-badge">Ansible</span>
+                                <span class="badge bg-success tech-badge">Pulumi</span>
+                                <span class="badge bg-success tech-badge">CloudFormation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card">
+                        <div class="card-body p-4 text-center">
+                            <i class="fas fa-box tech-icon"></i>
+                            <h3 class="mb-3">Containerization</h3>
+                            <p class="mb-4">Package applications with dependencies for consistent environments across deployments.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-info tech-badge">Docker</span>
+                                <span class="badge bg-info tech-badge">Kubernetes</span>
+                                <span class="badge bg-info tech-badge">Helm</span>
+                                <span class="badge bg-info tech-badge">OpenShift</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Our DevOps Pipeline</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="pipeline-step">
+                        <div class="step-number">1</div>
+                        <h4>Plan & Code</h4>
+                        <p>Version control with Git, collaborative coding environments, and issue tracking integration.</p>
+                        <div class="mt-2">
+                            <span class="badge bg-secondary tech-badge">Git</span>
+                            <span class="badge bg-secondary tech-badge">GitHub/GitLab</span>
+                            <span class="badge bg-secondary tech-badge">Jira</span>
+                        </div>
+                    </div>
+                    <div class="pipeline-step">
+                        <div class="step-number">2</div>
+                        <h4>Build & Test</h4>
+                        <p>Automated builds, unit testing, integration testing, and code quality analysis.</p>
+                        <div class="mt-2">
+                            <span class="badge bg-secondary tech-badge">Maven/Gradle</span>
+                            <span class="badge bg-secondary tech-badge">JUnit</span>
+                            <span class="badge bg-secondary tech-badge">SonarQube</span>
+                        </div>
+                    </div>
+                    <div class="pipeline-step">
+                        <div class="step-number">3</div>
+                        <h4>Release & Deploy</h4>
+                        <p>Automated deployment to staging and production environments with rollback capabilities.</p>
+                        <div class="mt-2">
+                            <span class="badge bg-secondary tech-badge">Helm</span>
+                            <span class="badge bg-secondary tech-badge">Kustomize</span>
+                            <span class="badge bg-secondary tech-badge">Spinnaker</span>
+                        </div>
+                    </div>
+                    <div class="pipeline-step">
+                        <div class="step-number">4</div>
+                        <h4>Operate & Monitor</h4>
+                        <p>Infrastructure monitoring, log management, and performance optimization.</p>
+                        <div class="mt-2">
+                            <span class="badge bg-secondary tech-badge">Prometheus</span>
+                            <span class="badge bg-secondary tech-badge">Grafana</span>
+                            <span class="badge bg-secondary tech-badge">ELK Stack</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">DevOps Benefits</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="text-center p-4">
+                        <div class="feature-icon">
+                            <i class="fas fa-bolt fa-2x"></i>
+                        </div>
+                        <h4>Faster Releases</h4>
+                        <p>Reduce deployment times from weeks to minutes with automated pipelines.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center p-4">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt fa-2x"></i>
+                        </div>
+                        <h4>Improved Reliability</h4>
+                        <p>Catch issues early with automated testing and consistent environments.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center p-4">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line fa-2x"></i>
+                        </div>
+                        <h4>Scalable Infrastructure</h4>
+                        <p>Easily scale your systems up or down to meet demand.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center mb-5">Our DevOps Toolchain</h2>
+            <div class="row g-4">
+                <div class="col-md-3 col-6 text-center">
+                    <img src="https://cdn.worldvectorlogo.com/logos/docker.svg" alt="Docker" class="img-fluid" style="height: 60px; filter: brightness(0) invert(1);">
+                    <p class="mt-2 mb-0">Docker</p>
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <img src="https://cdn.worldvectorlogo.com/logos/kubernetes.svg" alt="Kubernetes" class="img-fluid" style="height: 60px; filter: brightness(0) invert(1);">
+                    <p class="mt-2 mb-0">Kubernetes</p>
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <img src="https://cdn.worldvectorlogo.com/logos/terraform-enterprise.svg" alt="Terraform" class="img-fluid" style="height: 60px; filter: brightness(0) invert(1);">
+                    <p class="mt-2 mb-0">Terraform</p>
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <img src="https://cdn.worldvectorlogo.com/logos/ansible.svg" alt="Ansible" class="img-fluid" style="height: 60px; filter: brightness(0) invert(1);">
+                    <p class="mt-2 mb-0">Ansible</p>
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <img src="https://cdn.worldvectorlogo.com/logos/jenkins-1.svg" alt="Jenkins" class="img-fluid" style="height: 60px; filter: brightness(0) invert(1);">
+                    <p class="mt-2 mb-0">Jenkins</p>
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <img src="https://cdn.worldvectorlogo.com/logos/prometheus.svg" alt="Prometheus" class="img-fluid" style="height: 60px; filter: brightness(0) invert(1);">
+                    <p class="mt-2 mb-0">Prometheus</p>
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <img src="https://cdn.worldvectorlogo.com/logos/grafana.svg" alt="Grafana" class="img-fluid" style="height: 60px; filter: brightness(0) invert(1);">
+                    <p class="mt-2 mb-0">Grafana</p>
+                </div>
+                <div class="col-md-3 col-6 text-center">
+                    <img src="https://cdn.worldvectorlogo.com/logos/elasticsearch.svg" alt="Elasticsearch" class="img-fluid" style="height: 60px; filter: brightness(0) invert(1);">
+                    <p class="mt-2 mb-0">Elastic Stack</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
